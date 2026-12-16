@@ -1,0 +1,134 @@
+:root {
+  --primary-navy: #1e3a5f;
+  --accent-blue: #2563eb;
+  --surface-bg: #f4f7fb;
+  --card-border: #e2e8f0;
+}
+
+body {
+  background-color: var(--surface-bg);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.navbar-academic {
+  background: linear-gradient(135deg, #162d4c 0%, #1e3a5f 100%);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.12);
+}
+
+.card-clean {
+  background: #ffffff;
+  border: 1px solid var(--card-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.stat-card {
+  border: 1px solid var(--card-border);
+  border-radius: 0.75rem;
+  background: #ffffff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.auth-hero {
+  background: linear-gradient(145deg, #162d4c 0%, #1d4ed8 100%);
+  color: #ffffff;
+  border-radius: 0.85rem;
+}
+
+.table th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.55);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.modal-dialog-custom {
+  width: 100%;
+  max-width: 780px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 0.85rem;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+}
+
+.receipt-paper {
+  border: 2px solid #cbd5e1;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  padding: 1.75rem;
+}
+
+.receipt-header {
+  border-bottom: 2px solid #1e3a5f;
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+
+  .no-print,
+  .navbar,
+  nav {
+    display: none !important;
+  }
+
+  .modal-backdrop-custom {
+    position: static !important;
+    background: transparent !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .modal-dialog-custom {
+    max-width: 100% !important;
+    max-height: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .receipt-paper {
+    border: 1px solid #334155 !important;
+    padding: 1rem !important;
+  }
+
+  .print-only-full {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
